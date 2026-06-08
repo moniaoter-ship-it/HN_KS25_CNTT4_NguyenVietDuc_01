@@ -112,8 +112,7 @@ while True:
     print("4. Xoa sinh vien")
     print("5. Tim kiem sinh vien")
     print("6. Thong ke hoc luc")
-    print("7. Phan loai hoc luc")
-    print("8. Thoat")
+    print("7. Thoat")
 
     choice = input("Nhap lua chon: ")
 
@@ -126,8 +125,8 @@ while True:
     elif choice == "3":
         cap_nhat_sinh_vien()
 
-    elif choice == "8":
-        print("Tam biet!")
+    elif choice == "7":
+        print("Thoat!")
         break
 
     else:
